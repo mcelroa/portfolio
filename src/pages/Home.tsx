@@ -12,7 +12,7 @@ export default function Home() {
         clean code, great UX, and continuous learning.
       </p>
       <a
-        href="/projects"
+        href="./projects"
         className="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg text-lg font-medium hover:bg-blue-700 transition-colors">
         View My Work
       </a>
