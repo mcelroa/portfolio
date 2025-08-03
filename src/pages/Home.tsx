@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 export default function Home() {
   return (
     <section className="flex flex-col items-center justify-center text-center px-4 py-20 bg-white">
@@ -11,11 +13,11 @@ export default function Home() {
         I build fast, modern, and accessible web applications. Passionate about
         clean code, great UX, and continuous learning.
       </p>
-      <a
-        href="./projects"
+      <Link
+        to="/projects"
         className="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg text-lg font-medium hover:bg-blue-700 transition-colors">
         View My Work
-      </a>
+      </Link>
     </section>
   );
 }
